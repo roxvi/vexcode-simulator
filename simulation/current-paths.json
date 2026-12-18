@@ -1,0 +1,423 @@
+{
+  "source": "adb395a5550db146e28458dd8dc00dcd47efe69a9482f32352d6a043a70d5246",
+  "tests": [
+    {
+      "name": "hopper1",
+      "material": "Steel",
+      "direction": 1,
+      "atLoad": 0,
+      "last": [
+        {
+          "id": 1,
+          "material": "Steel",
+          "massG": 8.4194,
+          "position": [
+            -1.146,
+            33.519,
+            -1.189
+          ],
+          "contacts": [
+            "ramp_mount",
+            "hopper_frame"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "upper chute / transfer"
+        }
+      ]
+    },
+    {
+      "name": "hopper1",
+      "material": "Wood",
+      "direction": -1,
+      "atLoad": 0,
+      "last": [
+        {
+          "id": 1,
+          "material": "Wood",
+          "massG": 0.7186,
+          "position": [
+            -1.145,
+            33.507,
+            -1.184
+          ],
+          "contacts": [
+            "ramp_mount",
+            "hopper_frame"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "upper chute / transfer"
+        }
+      ]
+    },
+    {
+      "name": "transfer",
+      "material": "Clear",
+      "direction": 1,
+      "atLoad": 0,
+      "last": [
+        {
+          "id": 1,
+          "material": "Clear",
+          "massG": 1.2656,
+          "position": [
+            0,
+            33.519,
+            -1.189
+          ],
+          "contacts": [
+            "ramp_mount",
+            "hopper_frame"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "upper chute / transfer"
+        }
+      ]
+    },
+    {
+      "name": "hand",
+      "material": "Wood",
+      "direction": 1,
+      "atLoad": 1,
+      "last": [
+        {
+          "id": 1,
+          "material": "Wood",
+          "massG": 0.7186,
+          "position": [
+            27.684,
+            51.394,
+            -175.366
+          ],
+          "contacts": [
+            "bin_base"
+          ],
+          "exit": {
+            "hole": 1,
+            "x": 29.884,
+            "y": 56.728,
+            "offset": 0.879,
+            "time": 8.01583
+          },
+          "stations": {
+            "load": 0.1025,
+            "beam": 1.52333,
+            "optical": 2.70167,
+            "drop": 7.7025
+          },
+          "bin": null,
+          "destination": "middle-right bin"
+        }
+      ]
+    },
+    {
+      "name": "hand",
+      "material": "Clear",
+      "direction": 1,
+      "atLoad": 1,
+      "last": [
+        {
+          "id": 1,
+          "material": "Clear",
+          "massG": 1.2656,
+          "position": [
+            24.574,
+            51.524,
+            -175.366
+          ],
+          "contacts": [
+            "bin_base"
+          ],
+          "exit": {
+            "hole": 1,
+            "x": 30.559,
+            "y": 56.644,
+            "offset": 0.886,
+            "time": 8.09833
+          },
+          "stations": {
+            "load": 0.1025,
+            "beam": 1.52333,
+            "optical": 2.7025,
+            "drop": 7.70333
+          },
+          "bin": null,
+          "destination": "middle-right bin"
+        }
+      ]
+    },
+    {
+      "name": "hand",
+      "material": "Opaque",
+      "direction": 1,
+      "atLoad": 1,
+      "last": [
+        {
+          "id": 1,
+          "material": "Opaque",
+          "massG": 1.2012,
+          "position": [
+            52.599,
+            51.601,
+            -175.366
+          ],
+          "contacts": [
+            "bin_base"
+          ],
+          "exit": {
+            "hole": 1,
+            "x": 29.685,
+            "y": 56.872,
+            "offset": 0.885,
+            "time": 8.11083
+          },
+          "stations": {
+            "load": 0.1025,
+            "beam": 1.52333,
+            "optical": 2.7025,
+            "drop": 7.70333
+          },
+          "bin": null,
+          "destination": "middle-right bin"
+        }
+      ]
+    },
+    {
+      "name": "hopper12",
+      "material": "Steel",
+      "direction": 1,
+      "atLoad": 0,
+      "last": [
+        {
+          "id": 1,
+          "material": "Clear",
+          "massG": 1.2656,
+          "position": [
+            1.498,
+            27.192,
+            -0.161
+          ],
+          "contacts": [
+            "marble",
+            "ramp_mount"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "upper chute / transfer"
+        },
+        {
+          "id": 2,
+          "material": "Wood",
+          "massG": 0.7186,
+          "position": [
+            -13.1,
+            56.436,
+            -82.234
+          ],
+          "contacts": [
+            "disk_cover"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "inlet ramp"
+        },
+        {
+          "id": 3,
+          "material": "Opaque",
+          "massG": 1.2012,
+          "position": [
+            -0.688,
+            23.987,
+            11.926
+          ],
+          "contacts": [
+            "hopper_frame",
+            "marble"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "upper chute / transfer"
+        },
+        {
+          "id": 4,
+          "material": "Steel",
+          "massG": 8.4194,
+          "position": [
+            -8.863,
+            2.948,
+            43.267
+          ],
+          "contacts": [
+            "feed_wheel",
+            "marble"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "hopper"
+        },
+        {
+          "id": 5,
+          "material": "Clear",
+          "massG": 1.2656,
+          "position": [
+            -664.462,
+            75.902,
+            -26915.543
+          ],
+          "contacts": [],
+          "exit": {
+            "hole": -1,
+            "x": -122.25,
+            "y": 31.117,
+            "offset": 129.888,
+            "time": 20.81083
+          },
+          "stations": {},
+          "bin": null,
+          "destination": "outside the assembly"
+        },
+        {
+          "id": 6,
+          "material": "Wood",
+          "massG": 0.7186,
+          "position": [
+            -11.309,
+            6.289,
+            31.276
+          ],
+          "contacts": [
+            "hopper_frame",
+            "feed_wheel",
+            "marble"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "hopper"
+        },
+        {
+          "id": 7,
+          "material": "Opaque",
+          "massG": 1.2012,
+          "position": [
+            -560.227,
+            65.941,
+            -57248.738
+          ],
+          "contacts": [],
+          "exit": {
+            "hole": -1,
+            "x": -107.021,
+            "y": 29.265,
+            "offset": 116.385,
+            "time": 14.825
+          },
+          "stations": {},
+          "bin": null,
+          "destination": "outside the assembly"
+        },
+        {
+          "id": 8,
+          "material": "Steel",
+          "massG": 8.4194,
+          "position": [
+            9.957,
+            2.902,
+            34.548
+          ],
+          "contacts": [
+            "hopper_frame",
+            "feed_wheel"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "hopper"
+        },
+        {
+          "id": 9,
+          "material": "Clear",
+          "massG": 1.2656,
+          "position": [
+            10.014,
+            -15.768,
+            34.452
+          ],
+          "contacts": [
+            "hopper_frame",
+            "feed_wheel",
+            "marble"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "hopper"
+        },
+        {
+          "id": 10,
+          "material": "Wood",
+          "massG": 0.7186,
+          "position": [
+            -1.124,
+            39.375,
+            -2.57
+          ],
+          "contacts": [
+            "marble",
+            "ramp_mount",
+            "ramp"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "inlet ramp"
+        },
+        {
+          "id": 11,
+          "material": "Opaque",
+          "massG": 1.2012,
+          "position": [
+            8.752,
+            -14.562,
+            47.029
+          ],
+          "contacts": [
+            "feed_wheel",
+            "marble"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "hopper"
+        },
+        {
+          "id": 12,
+          "material": "Steel",
+          "massG": 8.4194,
+          "position": [
+            0.652,
+            12.039,
+            16.008
+          ],
+          "contacts": [
+            "hopper_frame",
+            "marble"
+          ],
+          "exit": null,
+          "stations": {},
+          "bin": null,
+          "destination": "upper chute / transfer"
+        }
+      ]
+    }
+  ]
+}

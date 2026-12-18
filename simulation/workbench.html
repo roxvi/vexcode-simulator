@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marble Sorter · V5 Workbench</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header class="masthead">
+  <div><h1>Marble Sorter Workbench</h1><p>Assembly 69.step <span>/</span> VEX V5 <span>/</span> ½-inch marbles <span>/</span> Four-bin proposal</p></div>
+  <button type="button" id="results" aria-haspopup="dialog">Test results</button>
+</header>
+<dialog id="summary" aria-labelledby="summary-title">
+  <div class="summary-top"><h2 id="summary-title">Simulated routes</h2><button id="dismiss" type="button">Close</button></div>
+  <iframe id="map" title="Hopper and hand-load comparison"></iframe>
+  <a id="download-report" download="Marble_Sorter_Report.md">Save full test report</a>
+</dialog>
+<main>
+  <div class="workspace">
+    <section class="scene" aria-label="Marble sorter simulation">
+      <div class="viewport" id="viewport">
+        <div class="scene-tools">
+          <button id="cutaway" type="button" aria-pressed="true">Cutaway</button>
+          <button id="focus" type="button" aria-pressed="false">Flap close-up</button>
+          <button id="view" type="button">Full view</button>
+        </div>
+        <div class="stage" id="stage">Preparing assembly</div>
+        <div class="legend"><span class="dot"></span><span id="legend-text">Passive flap · assumed geometry</span></div>
+        <div class="orbit-hint">Drag to orbit · Scroll to zoom</div>
+      </div>
+      <div class="transport">
+        <button id="play" type="button" disabled>Replay</button>
+        <input id="timeline" type="range" min="0" max="10000" value="0" aria-label="Playback time" disabled>
+        <output id="clock">0.00 s</output>
+        <select id="rate" aria-label="Playback speed">
+          <option value=".15">0.15×</option><option value=".5">0.5×</option>
+          <option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+          <option value="8">8×</option>
+        </select>
+      </div>
+      <div class="telemetry" aria-label="Mechanical and sensor readings">
+        <section><span>Flap angle</span><strong id="flap-value">—</strong><small id="flap-detail">Passive hinge</small></section>
+        <section><span>Light · A</span><strong id="beam-value">—</strong><small id="light-detail">Photocell</small></section>
+        <section><span>Top · 1</span><strong id="top-value">—</strong><small id="top-detail">Optical</small></section>
+        <section><span>Side · 2</span><strong id="side-value">—</strong><small id="side-detail">Optical</small></section>
+        <section><span>Disk · 4</span><strong id="encoder-value">—</strong><small>Motor encoder</small></section>
+      </div>
+    </section>
+    <aside class="settings" aria-label="Test setup">
+      <h2>Run a simulation</h2>
+      <form id="setup">
+        <label class="full">Test
+          <select id="test">
+            <option value="replay" selected>V5 replay · 12 hand-loaded</option>
+            <option value="hand">Hand-load cycle</option>
+            <option value="flap">Flap only</option>
+            <option value="access">Straight drop above guide · STEP</option>
+            <option value="hopper12">Hopper feed · 12 marbles</option>
+            <option value="hopper1">Hopper feed · 1 marble</option>
+            <option value="transfer">Upper transfer</option>
+            <option value="station">Disk station</option>
+            <option value="hole">Drilled exit</option>
+          </select>
+        </label>
+        <div id="replay-panel" class="full">
+          <p class="eyebrow">RECORDED PROGRAM RUN</p>
+          <p class="batch-title"><strong id="batch-total">—</strong> in the right bins</p>
+          <p id="batch-caption">Hand loaded. The motor positions a three-bin tray. Steel falls through a passive flap to a fixed rear bin.</p>
+          <div id="batch-list" aria-label="Choose a marble from the recorded run"></div>
+          <div class="batch-action"><button id="prev" type="button">← Previous</button><button id="next" type="button">Next →</button></div>
+          <p class="batch-note">Choose Bin close-up to watch the tray move. Earlier marbles stay in the simulation.</p>
+        </div>
+        <div class="full advanced" id="parameters" hidden>
+          <label class="full" id="inlet-row">Inlet configuration
+            <select id="inlet"><option value="flap">Passive flap</option><option value="guide">Flap + trial guide</option><option value="bare">Original STEP · open bore</option></select>
+          </label>
+          <label class="full" id="tray-row" hidden>Drop mechanism
+            <select id="tray-setting">
+              <option value="100">New tray · Clear (+20 mm)</option>
+              <option value="0" selected>New tray · Wood (center)</option>
+              <option value="-100">New tray · Opaque (−20 mm)</option>
+              <option value="original">Original lower plate</option>
+            </select>
+          </label>
+          <label id="station-row" class="full" hidden>Station
+            <select id="station"><option value="load">Load inlet</option><option value="beam">Backlight</option>
+              <option value="optical">Optical</option><option value="drop">Right-side drop</option></select>
+          </label>
+          <label id="hole-row" class="full" hidden>Drilled exit
+            <select id="hole"><option value="0">Rear</option><option value="1">Middle right</option><option value="2">Front right</option></select>
+          </label>
+          <label>Material<select id="material"><option>Clear</option><option>Wood</option><option>Opaque</option><option selected>Steel</option></select></label>
+          <label>Diameter (mm)<input id="diameter" type="number" min="10" max="13.5" step=".05" value="12.7" required></label>
+          <label id="mass-row">Mass (g)<input id="mass" type="number" min=".2" max="15" step=".01" placeholder="Auto"></label>
+          <label id="threshold-row">Opening load (g)<input id="threshold" type="number" min=".5" max="12" step=".1" value="4.5" required></label>
+          <label id="height-row">Drop height (mm)<input id="height" type="number" min="1" max="200" step=".01" value="63.21" required></label>
+          <label>Offset (mm)<input id="offset" type="number" min="-1" max="1" step=".05" value="0" required></label>
+          <small class="full" id="mass-hint">Blank mass uses the estimated material density.</small>
+          <details class="full">
+            <summary>Hinge, motors and lighting</summary>
+            <div class="advanced">
+              <label class="full">Hinge damping (µN·m·s/rad)<input id="damping" type="number" min="5" max="80" step="1" value="46" required></label>
+              <label>Disk speed (%)<input id="speed" type="number" min="5" max="45" value="10" required></label>
+              <label>Disk trim (motor °)<input id="trim" type="number" min="-10" max="10" step=".25" value="0" required></label>
+              <label>Feeder park (°)<input id="park" type="number" min="-180" max="180" value="45" required></label>
+              <label>Feed direction<select id="direction"><option value="1">Forward</option><option value="-1">Reverse</option></select></label>
+              <label>Room light (%)<input type="number" id="room" min="0" max="95" value="14" required></label>
+              <label>Beam span (points)<input type="number" id="span" min="0" max="95" value="52" required></label>
+              <label>Top LED (%)<input type="number" id="top" min="0" max="100" value="65" required></label>
+              <label>Side LED (%)<input type="number" id="side" min="0" max="100" value="65" required></label>
+              <label class="toggle full"><input id="lamp" type="checkbox" checked>Flashlight on</label>
+              <small class="full">Beam span is the estimated increase over room light. The motor angles and lighting apply to live probes.</small>
+            </div>
+          </details>
+        </div>
+        <button id="run" class="primary full" type="submit" disabled>Play all 12</button>
+        <p class="run-status full" id="status" aria-live="polite">Loading the submitted geometry…</p>
+      </form>
+    </aside>
+  </div>
+  <section class="trace">
+    <div class="trace-title"><h2 id="results-heading">Path results</h2><p id="findings">Select a test to see the path.</p></div>
+    <div class="trace-scroll">
+      <table><thead id="headings"></thead><tbody id="checkpoints"></tbody></table>
+    </div>
+  </section>
+  <footer>The replay uses a proposed drop guide and sliding tray. Gold marks the assumed flap. Simulated mass, hinge response, reflectance and room light need measurement on the build. The passive flap has no electrical feedback.</footer>
+</main>
+<script id="retrofit" type="application/octet-stream">/* RETROFIT */</script>
+<script id="cad" type="application/octet-stream">/* GEOMETRY */</script>
+<script id="recorded" type="application/octet-stream">/* REPLAY */</script>
+<script id="path-diagram" type="application/octet-stream">/* DIAGRAM */</script>
+<script id="test-report" type="application/octet-stream">/* REPORT */</script>
+<script id="engine" type="text/plain">/* ENGINE */</script>
+<script>/* BUNDLE */</script>
+</body>
+</html>

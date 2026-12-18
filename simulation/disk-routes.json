@@ -1,0 +1,742 @@
+{
+  "source": "adb395a5550db146e28458dd8dc00dcd47efe69a9482f32352d6a043a70d5246",
+  "start": "optical",
+  "runs": [
+    {
+      "speed": 10,
+      "dir": "forward",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        51.38302230834961,
+        56.13605880737305,
+        -175.366455078125
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 31.189,
+        "y": 57.459,
+        "offset": 0.876,
+        "time": 1.05583
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.64333
+      }
+    },
+    {
+      "speed": 10,
+      "dir": "forward",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        67.90398406982422,
+        52.41740417480469,
+        -175.3064727783203
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 29.434,
+        "y": 57.404,
+        "offset": 0.884,
+        "time": 0.95083
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.6425
+      }
+    },
+    {
+      "speed": 10,
+      "dir": "forward",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        47.61766052246094,
+        58.88418197631836,
+        -175.366455078125
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 29.613,
+        "y": 56.952,
+        "offset": 0.887,
+        "time": 1.11583
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.64333
+      }
+    },
+    {
+      "speed": 10,
+      "dir": "reverse",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        35.912132263183594,
+        25.26240348815918,
+        -175.366455078125
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 29.984,
+        "y": 22.357,
+        "offset": 0.357,
+        "time": 2.18333
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.63667,
+        "load": 1.09167,
+        "drop": 1.55
+      }
+    },
+    {
+      "speed": 10,
+      "dir": "reverse",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        24.843841552734375,
+        16.88899803161621,
+        -175.366455078125
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 30.007,
+        "y": 22.334,
+        "offset": 0.346,
+        "time": 2.19917
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.63667,
+        "load": 1.09167,
+        "drop": 1.54917
+      }
+    },
+    {
+      "speed": 10,
+      "dir": "reverse",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        32.47344970703125,
+        25.693424224853516,
+        -175.36643981933594
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 29.985,
+        "y": 22.328,
+        "offset": 0.369,
+        "time": 2.21333
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.63667,
+        "load": 1.09167,
+        "drop": 1.55
+      }
+    },
+    {
+      "speed": 20,
+      "dir": "forward",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        24.240446090698242,
+        51.39546203613281,
+        -175.36643981933594
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 30.087,
+        "y": 57.939,
+        "offset": 0.498,
+        "time": 0.8525
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.47333
+      }
+    },
+    {
+      "speed": 20,
+      "dir": "forward",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        76.63216400146484,
+        53.93333053588867,
+        -175.3064727783203
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 29.516,
+        "y": 57.111,
+        "offset": 0.885,
+        "time": 0.93917
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.47583
+      }
+    },
+    {
+      "speed": 20,
+      "dir": "forward",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        28.314794540405273,
+        52.82706069946289,
+        -175.36643981933594
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 30.077,
+        "y": 58.34,
+        "offset": 0.877,
+        "time": 0.87667
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.47417
+      }
+    },
+    {
+      "speed": 20,
+      "dir": "reverse",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        32.301082611083984,
+        23.4121036529541,
+        -175.366455078125
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 29.99,
+        "y": 22.331,
+        "offset": 0.363,
+        "time": 1.6925
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.42833,
+        "load": 0.65583,
+        "drop": 0.92917
+      }
+    },
+    {
+      "speed": 20,
+      "dir": "reverse",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        33.989410400390625,
+        19.491050720214844,
+        -175.36647033691406
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 30.009,
+        "y": 22.356,
+        "offset": 0.335,
+        "time": 1.57083
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.42833,
+        "load": 0.65583,
+        "drop": 0.92833
+      }
+    },
+    {
+      "speed": 20,
+      "dir": "reverse",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        26.48142433166504,
+        20.89942169189453,
+        -175.36643981933594
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 30.01,
+        "y": 22.284,
+        "offset": 0.37,
+        "time": 1.7125
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.42833,
+        "load": 0.65583,
+        "drop": 0.92833
+      }
+    },
+    {
+      "speed": 5,
+      "dir": "forward",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        37.19953918457031,
+        53.33606719970703,
+        -175.366455078125
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 30.145,
+        "y": 57.826,
+        "offset": 0.371,
+        "time": 1.72917
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 1.055
+      }
+    },
+    {
+      "speed": 5,
+      "dir": "forward",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        30.331077575683594,
+        60.8138427734375,
+        -175.36643981933594
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 29.996,
+        "y": 57.651,
+        "offset": 0.354,
+        "time": 2.03417
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 1.055
+      }
+    },
+    {
+      "speed": 5,
+      "dir": "forward",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        26.183809280395508,
+        55.68351364135742,
+        -175.366455078125
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 30.186,
+        "y": 57.845,
+        "offset": 0.372,
+        "time": 1.7475
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 1.055
+      }
+    },
+    {
+      "speed": 5,
+      "dir": "reverse",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        89.02997589111328,
+        38.535499572753906,
+        -168.70179748535156
+      ],
+      "bin": "unverified",
+      "exit": {
+        "hole": -1,
+        "x": 63.559,
+        "y": 38.8,
+        "offset": 37.028,
+        "time": 4.2475
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 1.05167,
+        "load": 1.96417,
+        "drop": 2.86583
+      }
+    },
+    {
+      "speed": 5,
+      "dir": "reverse",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        30.925443649291992,
+        23.44200897216797,
+        -175.36643981933594
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 30.003,
+        "y": 22.332,
+        "offset": 0.351,
+        "time": 3.56917
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 1.0525,
+        "load": 1.96417,
+        "drop": 2.86667
+      }
+    },
+    {
+      "speed": 5,
+      "dir": "reverse",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        165.10989379882812,
+        51.92888641357422,
+        -1001.8857421875
+      ],
+      "bin": "uncaught",
+      "exit": {
+        "hole": -1,
+        "x": 63.299,
+        "y": 34.21,
+        "offset": 35.004,
+        "time": 3.95667
+      },
+      "contacts": [],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 1.0525,
+        "load": 1.96333,
+        "drop": 2.86583
+      }
+    },
+    {
+      "speed": 35,
+      "dir": "forward",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        75.8871078491211,
+        59.378292083740234,
+        -175.3064422607422
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 29.976,
+        "y": 58.316,
+        "offset": 0.887,
+        "time": 0.8125
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.42
+      }
+    },
+    {
+      "speed": 35,
+      "dir": "forward",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        23.4926700592041,
+        51.390045166015625,
+        -175.366455078125
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 30.121,
+        "y": 57.831,
+        "offset": 0.387,
+        "time": 0.84583
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.42
+      }
+    },
+    {
+      "speed": 35,
+      "dir": "forward",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        24.83049201965332,
+        51.86225509643555,
+        -175.36643981933594
+      ],
+      "bin": "middle right",
+      "exit": {
+        "hole": 1,
+        "x": 30.14,
+        "y": 57.966,
+        "offset": 0.501,
+        "time": 0.80417
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "drop": 0.42
+      }
+    },
+    {
+      "speed": 35,
+      "dir": "reverse",
+      "material": "Clear",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22415924072266
+      ],
+      "position": [
+        44.08660125732422,
+        37.47833251953125,
+        -117.98394775390625
+      ],
+      "bin": "uncaught",
+      "exit": null,
+      "contacts": [
+        "outlet_plate"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.33917,
+        "load": 0.46917,
+        "drop": 0.69667
+      }
+    },
+    {
+      "speed": 35,
+      "dir": "reverse",
+      "material": "Wood",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.22439575195312
+      ],
+      "position": [
+        31.895448684692383,
+        22.842235565185547,
+        -175.36643981933594
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 30.017,
+        "y": 22.34,
+        "offset": 0.335,
+        "time": 1.35833
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.33917,
+        "load": 0.46917,
+        "drop": 0.69667
+      }
+    },
+    {
+      "speed": 35,
+      "dir": "reverse",
+      "material": "Opaque",
+      "initial": [
+        0,
+        5.014398097991943,
+        -99.2242431640625
+      ],
+      "position": [
+        32.17125701904297,
+        25.123924255371094,
+        -175.36643981933594
+      ],
+      "bin": "front right",
+      "exit": {
+        "hole": 2,
+        "x": 29.993,
+        "y": 22.333,
+        "offset": 0.36,
+        "time": 1.3575
+      },
+      "contacts": [
+        "bin_base"
+      ],
+      "stations": {
+        "optical": 0.00083,
+        "beam": 0.33917,
+        "load": 0.46917,
+        "drop": 0.68583
+      }
+    }
+  ]
+}

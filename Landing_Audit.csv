@@ -1,0 +1,13 @@
+Marble,Input,Assembly 1 opening,Assembly 1 X (mm),Assembly 1 Y (mm),Assembly 1 Z (mm),Assembly 69 with tray opening,Tray at catch (mm),Verified bin,End of batch X (mm),End of batch Y (mm),End of batch Z (mm),End tray position (mm)
+1,Steel,rear,-4.9366,67.2887,-175.3664,rear,,Steel,-5.4638,67.1201,-175.3912,20
+2,Clear,middle right,46.7671,54.1836,-175.3664,guide,20,Clear,38.0461,37.3644,-172.4518,20
+3,Wood,middle right,48.5473,51.4048,-175.3665,guide,0,Wood,25.3496,57.3641,-172.4517,20
+4,Opaque,middle right,42.0353,51.4396,-175.3665,guide,-20,Opaque,31.9703,77.3644,-172.4518,20
+5,Clear,middle right,36.2149,61.0555,-175.3665,guide,20,Clear,25.3496,37.3641,-172.4504,20
+6,Steel,rear,-4.0178,72.1725,-175.3665,rear,,Steel,5.1709,74.0675,-175.3682,20
+7,Opaque,middle right,49.2484,54.8527,-175.3665,guide,-20,Opaque,44.6507,78.0368,-172.4505,20
+8,Wood,middle right,25.4822,51.4137,-175.3665,guide,0,Wood,44.6504,57.3642,-172.4517,20
+9,Wood,middle right,37.3906,52.9158,-175.3665,guide,0,Wood,35.0011,62.6651,-166.1287,20
+10,Opaque,middle right,37.3205,51.3853,-175.3665,guide,-20,Opaque,25.3494,82.665,-163.0025,20
+11,Steel,rear,-3.839,69.942,-175.3665,rear,,Steel,-5.427,81.301,-175.3668,20
+12,Clear,middle right,49.183,51.5332,-175.3665,guide,20,Clear,44.6506,42.6647,-162.9926,20

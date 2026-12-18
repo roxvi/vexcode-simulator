@@ -1,0 +1,74 @@
+{
+  "stalled_tray": "disk stayed at optical",
+  "unknown": "halted without count",
+  "wood_probes": [
+    {
+      "retrofit": false,
+      "degrees": 0,
+      "position": [
+        31.352861404418945,
+        51.57636642456055,
+        -175.36643981933594
+      ],
+      "crossing": {
+        "hole": 1,
+        "x": 29.951,
+        "y": 56.691,
+        "offset": 0.882,
+        "time": 2.73917
+      },
+      "bin": null
+    },
+    {
+      "retrofit": true,
+      "degrees": 100,
+      "position": [
+        27.18106460571289,
+        40.8729133605957,
+        -172.45033264160156
+      ],
+      "crossing": {
+        "hole": 3,
+        "x": 34.476,
+        "y": 40.399,
+        "offset": 0.65,
+        "time": 2.56417
+      },
+      "bin": "Clear"
+    },
+    {
+      "retrofit": true,
+      "degrees": 0,
+      "position": [
+        27.18106460571289,
+        40.8729133605957,
+        -172.45033264160156
+      ],
+      "crossing": {
+        "hole": 3,
+        "x": 34.476,
+        "y": 40.399,
+        "offset": 0.65,
+        "time": 2.56417
+      },
+      "bin": "Wood"
+    },
+    {
+      "retrofit": true,
+      "degrees": -100,
+      "position": [
+        27.180994033813477,
+        40.855621337890625,
+        -172.45033264160156
+      ],
+      "crossing": {
+        "hole": 3,
+        "x": 34.476,
+        "y": 40.399,
+        "offset": 0.65,
+        "time": 2.56417
+      },
+      "bin": "Opaque"
+    }
+  ]
+}

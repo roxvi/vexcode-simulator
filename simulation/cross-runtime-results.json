@@ -1,0 +1,4116 @@
+{
+  "runtime": "(name='micropython', version=(1, 13, 0), mpy=773)",
+  "device_interface": "local simulated V5 API",
+  "reboot": {
+    "startup": [
+      "FLAP SORTER  |  Hand load",
+      "Run SETUP to check all four bins.",
+      "Loaded FLMAN0.CSV"
+    ],
+    "events": [
+      [
+        "PATH CHECKED",
+        "All four catches confirmed.",
+        "Empty all bins before sorting."
+      ],
+      [
+        "BATCH COMPLETE",
+        "12 of 12 confirmed",
+        "Steel 5     Clear 3",
+        "Wood 2      Opaque 2"
+      ]
+    ],
+    "loads": [
+      {
+        "phase": "SETUP",
+        "expected": "Steel",
+        "offset": 0.0,
+        "title": "TEST STEEL",
+        "load": {
+          "time": 5.38,
+          "flap": {
+            "angle": 0,
+            "peak": 81.63,
+            "firstOpen": 4.4116666666669495,
+            "lastOpen": 4.723333333333665,
+            "maxAnchorError": 0.0088
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -4.400012016296387,
+                79.37574768066406,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 4.3825
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.387,
+                "y": 75.1,
+                "offset": 0.399,
+                "time": 4.5925
+              },
+              "massG": 8.419367021437505
+            }
+          ],
+          "result": "steel bin"
+        },
+        "cup": "Steel"
+      },
+      {
+        "phase": "SETUP",
+        "expected": "Opaque",
+        "offset": 0.0,
+        "title": "TEST OPAQUE",
+        "load": {
+          "time": 13.77,
+          "flap": {
+            "angle": 0,
+            "peak": 10.423,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0012
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": null,
+              "position": [
+                0.3905121088027954,
+                74.59019470214844,
+                -99.21338653564453
+              ],
+              "contacts": [
+                "steel_flap",
+                "disk"
+              ],
+              "stations": {
+                "load": 12.7725
+              },
+              "exit": null,
+              "massG": 1.2012345304471346
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 22.71,
+          "flap": {
+            "angle": 0,
+            "peak": 10.423,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0012
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Opaque",
+              "position": [
+                27.851795196533203,
+                41.85715103149414,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 12.7725,
+                "beam": 14.2025,
+                "optical": 15.3925,
+                "drop": 21.5625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.42,
+                "y": 40.422,
+                "offset": 0.709,
+                "time": 21.695
+              },
+              "massG": 1.2012345304471346
+            }
+          ],
+          "result": "Opaque"
+        },
+        "cup": "Opaque"
+      },
+      {
+        "phase": "SETUP",
+        "expected": "Wood",
+        "offset": 0.0,
+        "title": "TEST WOOD",
+        "load": {
+          "time": 25.34,
+          "flap": {
+            "angle": 0,
+            "peak": 6.093,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0009
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": null,
+              "position": [
+                0.2117684781551361,
+                75.5734634399414,
+                -99.2103042602539
+              ],
+              "contacts": [
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 24.3425
+              },
+              "exit": null,
+              "massG": 0.718595656606768
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 34.28,
+          "flap": {
+            "angle": 0,
+            "peak": 6.093,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0009
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Wood",
+              "position": [
+                30.645587921142578,
+                41.68986892700195,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 24.3425,
+                "beam": 25.77333,
+                "optical": 26.96167,
+                "drop": 33.1325
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.584,
+                "y": 40.421,
+                "offset": 0.581,
+                "time": 33.265
+              },
+              "massG": 0.718595656606768
+            }
+          ],
+          "result": "Wood"
+        },
+        "cup": "Wood"
+      },
+      {
+        "phase": "SETUP",
+        "expected": "Clear",
+        "offset": 0.0,
+        "title": "TEST CLEAR",
+        "load": {
+          "time": 36.91,
+          "flap": {
+            "angle": 0,
+            "peak": 11,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0012
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": null,
+              "position": [
+                0.39199671149253845,
+                75.63392639160156,
+                -99.21304321289062
+              ],
+              "contacts": [
+                "steel_flap",
+                "disk",
+                "middle_frame"
+              ],
+              "stations": {
+                "load": 35.9125
+              },
+              "exit": null,
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 45.85,
+          "flap": {
+            "angle": 0,
+            "peak": 11,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0012
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Clear",
+              "position": [
+                28.180580139160156,
+                41.38603210449219,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 35.9125,
+                "beam": 37.34333,
+                "optical": 38.5325,
+                "drop": 44.7025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.441,
+                "y": 40.417,
+                "offset": 0.689,
+                "time": 44.835
+              },
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "Clear"
+        },
+        "cup": "Clear"
+      },
+      {
+        "phase": "SORT",
+        "expected": "Steel",
+        "offset": 0.0,
+        "title": "0 / 12 CONFIRMED",
+        "load": {
+          "time": 55.77,
+          "flap": {
+            "angle": 0,
+            "peak": 81.632,
+            "firstOpen": 54.800833333291614,
+            "lastOpen": 55.111666666624664,
+            "maxAnchorError": 0.0083
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -4.365113735198975,
+                77.88920593261719,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            }
+          ],
+          "result": "steel bin"
+        },
+        "cup": "Steel",
+        "allBins": [
+          "Steel"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Opaque",
+        "offset": 0.25,
+        "title": "1 / 12 CONFIRMED",
+        "load": {
+          "time": 56.87,
+          "flap": {
+            "angle": 0,
+            "peak": 10.772,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0011
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -2.4187188148498535,
+                81.72412872314453,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": null,
+              "position": [
+                0.10136105865240097,
+                75.55183410644531,
+                -99.2137451171875
+              ],
+              "contacts": [
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 55.8725
+              },
+              "exit": null,
+              "massG": 1.2012345304471346
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 66.65,
+          "flap": {
+            "angle": 0,
+            "peak": 10.772,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0011
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                3.96854829788208,
+                86.64595031738281,
+                -175.36648559570312
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                26.84600067138672,
+                41.87061309814453,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            }
+          ],
+          "result": "Opaque"
+        },
+        "cup": "Opaque",
+        "allBins": [
+          "Steel",
+          "Opaque"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Clear",
+        "offset": -0.25,
+        "title": "2 / 12 CONFIRMED",
+        "load": {
+          "time": 69.28,
+          "flap": {
+            "angle": -0.001,
+            "peak": 10.63,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0013
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                3.4560770988464355,
+                85.84043884277344,
+                -175.36648559570312
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                28.15566635131836,
+                40.665767669677734,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": null,
+              "position": [
+                -0.49364858865737915,
+                74.69819641113281,
+                -99.21105194091797
+              ],
+              "contacts": [
+                "disk",
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 68.2825
+              },
+              "exit": null,
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 79.06,
+          "flap": {
+            "angle": 0,
+            "peak": 10.63,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0013
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                2.2153680324554443,
+                83.78141784667969,
+                -175.36648559570312
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                35.04206848144531,
+                79.61595916748047,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                29.233909606933594,
+                40.946067810058594,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "Clear"
+        },
+        "cup": "Clear",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Steel",
+        "offset": 0.5,
+        "title": "3 / 12 CONFIRMED",
+        "load": {
+          "time": 81.69,
+          "flap": {
+            "angle": 0,
+            "peak": 82.962,
+            "firstOpen": 80.72083333326805,
+            "lastOpen": 81.0958333332677,
+            "maxAnchorError": 0.0144
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.422198295593262,
+                84.91641235351562,
+                -175.36643981933594
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                35.64955139160156,
+                77.47763061523438,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                26.991744995117188,
+                37.566253662109375,
+                -172.4503631591797
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                4.402487277984619,
+                72.44123840332031,
+                -175.36643981933594
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            }
+          ],
+          "result": "steel bin"
+        },
+        "cup": "Steel",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Wood",
+        "offset": -0.5,
+        "title": "4 / 12 CONFIRMED",
+        "load": {
+          "time": 82.79,
+          "flap": {
+            "angle": 0,
+            "peak": 5.649,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.001
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.448114395141602,
+                82.4380111694336,
+                -175.36659240722656
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                35.813011169433594,
+                77.57833862304688,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                28.020702362060547,
+                37.918731689453125,
+                -172.4503631591797
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.1800384521484375,
+                75.4621353149414,
+                -175.3665313720703
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": null,
+              "position": [
+                -0.4427940845489502,
+                75.51801300048828,
+                -99.21038818359375
+              ],
+              "contacts": [
+                "disk",
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 81.7925
+              },
+              "exit": null,
+              "massG": 0.718595656606768
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 91.73,
+          "flap": {
+            "angle": 0,
+            "peak": 5.649,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.001
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.403598308563232,
+                84.55371856689453,
+                -175.36659240722656
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                36.693180084228516,
+                60.55535888671875,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                33.267791748046875,
+                20.57484245300293,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.132347106933594,
+                77.27397918701172,
+                -175.3665313720703
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                30.81504249572754,
+                41.46718978881836,
+                -172.4503173828125
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            }
+          ],
+          "result": "Wood"
+        },
+        "cup": "Wood",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Clear",
+        "offset": 0.75,
+        "title": "5 / 12 CONFIRMED",
+        "load": {
+          "time": 94.36,
+          "flap": {
+            "angle": 0,
+            "peak": 7.842,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0003
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.403598308563232,
+                85.03528594970703,
+                -175.36659240722656
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                36.813568115234375,
+                62.66432571411133,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                33.612674713134766,
+                22.136459350585938,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.132347106933594,
+                77.51888275146484,
+                -175.3665313720703
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                25.350107192993164,
+                38.2662239074707,
+                -172.4503173828125
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": null,
+              "position": [
+                0.4791949391365051,
+                75.03582000732422,
+                -99.2143783569336
+              ],
+              "contacts": [
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 93.3625
+              },
+              "exit": null,
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 103.3,
+          "flap": {
+            "angle": 0,
+            "peak": 7.842,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0005
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.403598308563232,
+                85.89252471923828,
+                -175.36659240722656
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                36.83611297607422,
+                79.4777603149414,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                43.1921272277832,
+                42.63566589355469,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.132347106933594,
+                78.33736419677734,
+                -175.3665313720703
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.13564682006836,
+                60.91655731201172,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                30.16810417175293,
+                37.449745178222656,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "Clear"
+        },
+        "cup": "Clear",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Steel",
+        "offset": 0.0,
+        "title": "6 / 12 CONFIRMED",
+        "load": {
+          "time": 105.93,
+          "flap": {
+            "angle": 0,
+            "peak": 81.631,
+            "firstOpen": 104.960833333246,
+            "lastOpen": 105.26916666657905,
+            "maxAnchorError": 0.0084
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.450250148773193,
+                89.29174041748047,
+                -175.36672973632812
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                36.83611297607422,
+                77.75302124023438,
+                -172.4503631591797
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.47804641723633,
+                40.50897216796875,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray",
+                "marble"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.180985927581787,
+                82.31533813476562,
+                -175.38714599609375
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.41762924194336,
+                58.47560501098633,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                32.10477066040039,
+                37.44362258911133,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray",
+                "marble"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                3.360442638397217,
+                69.13216400146484,
+                -175.36643981933594
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            }
+          ],
+          "result": "steel bin"
+        },
+        "cup": "Steel",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear",
+          "Steel"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Opaque",
+        "offset": 0.25,
+        "title": "7 / 12 CONFIRMED",
+        "load": {
+          "time": 107.03,
+          "flap": {
+            "angle": 0,
+            "peak": 10.771,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0011
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.450250148773193,
+                89.29174041748047,
+                -175.36672973632812
+              ],
+              "contacts": [
+                "bin_base_new",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                36.83611297607422,
+                78.05514526367188,
+                -172.4503631591797
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.58058547973633,
+                39.985557556152344,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray",
+                "marble"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.174691677093506,
+                82.23583984375,
+                -175.38714599609375
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.51833724975586,
+                57.58795928955078,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                32.10477066040039,
+                37.39326858520508,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray",
+                "marble"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                4.5978779792785645,
+                67.14005279541016,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": null,
+              "position": [
+                0.09868636727333069,
+                75.55182647705078,
+                -99.21373748779297
+              ],
+              "contacts": [
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 106.0325
+              },
+              "exit": null,
+              "massG": 1.2012345304471346
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 116.81,
+          "flap": {
+            "angle": 0,
+            "peak": 10.771,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0011
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.450250148773193,
+                89.29174041748047,
+                -175.36672973632812
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                42.752708435058594,
+                42.47220230102539,
+                -172.4503173828125
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.34583282470703,
+                0.9213446378707886,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.118730068206787,
+                82.23583984375,
+                -175.38714599609375
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.892253875732422,
+                19.043392181396484,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                28.38756561279297,
+                -0.5070993304252625,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                0.47346562147140503,
+                69.54850006103516,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                25.445789337158203,
+                42.016563415527344,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            }
+          ],
+          "result": "Opaque"
+        },
+        "cup": "Opaque",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear",
+          "Steel",
+          "Opaque"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Clear",
+        "offset": -0.25,
+        "title": "8 / 12 CONFIRMED",
+        "load": {
+          "time": 119.44,
+          "flap": {
+            "angle": -0.001,
+            "peak": 10.63,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0013
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.450250148773193,
+                89.29174041748047,
+                -175.36672973632812
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                38.040489196777344,
+                39.31403732299805,
+                -172.4503173828125
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.22544479370117,
+                2.282590389251709,
+                -172.4503631591797
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.107404708862305,
+                82.23583984375,
+                -175.38714599609375
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.892253875732422,
+                21.405052185058594,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                26.918790817260742,
+                2.345907211303711,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                -0.2209719866514206,
+                70.03006744384766,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                25.360021591186523,
+                38.62567901611328,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 9,
+              "bin": null,
+              "position": [
+                -0.4942617416381836,
+                74.69892120361328,
+                -99.21109008789062
+              ],
+              "contacts": [
+                "disk",
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 118.4425
+              },
+              "exit": null,
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 129.22,
+          "flap": {
+            "angle": 0,
+            "peak": 10.63,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0013
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.433764934539795,
+                89.29174041748047,
+                -175.36672973632812
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                44.50763702392578,
+                79.93988037109375,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.65056228637695,
+                37.36423873901367,
+                -172.45140075683594
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.180322647094727,
+                82.23519134521484,
+                -175.38714599609375
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.892253875732422,
+                60.98652267456055,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                25.349430084228516,
+                37.3640022277832,
+                -172.4508056640625
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                -1.901564121246338,
+                70.95879364013672,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                29.163000106811523,
+                80.40869903564453,
+                -172.4503173828125
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 9,
+              "bin": "Clear",
+              "position": [
+                35.000144958496094,
+                42.66507339477539,
+                -166.12518310546875
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 118.4425,
+                "beam": 119.8725,
+                "optical": 121.0625,
+                "drop": 128.0725
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.435,
+                "y": 40.388,
+                "offset": 0.678,
+                "time": 128.205
+              },
+              "massG": 1.2655863802925167
+            }
+          ],
+          "result": "Clear"
+        },
+        "cup": "Clear",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear",
+          "Steel",
+          "Opaque",
+          "Clear"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Steel",
+        "offset": 0.5,
+        "title": "9 / 12 CONFIRMED",
+        "load": {
+          "time": 131.85,
+          "flap": {
+            "angle": 0,
+            "peak": 81.649,
+            "firstOpen": 130.88166666655576,
+            "lastOpen": 131.19166666655548,
+            "maxAnchorError": 0.0145
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.448221683502197,
+                89.29206848144531,
+                -175.38134765625
+              ],
+              "contacts": [
+                "bin_base_new",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                43.835689544677734,
+                77.36439514160156,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.65031814575195,
+                37.36423873901367,
+                -172.45140075683594
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.171361446380615,
+                82.21902465820312,
+                -175.39161682128906
+              ],
+              "contacts": [
+                "bin_base_new"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.892253875732422,
+                58.6339225769043,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                25.349721908569336,
+                37.3640022277832,
+                -172.4508056640625
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                5.181825637817383,
+                67.09015655517578,
+                -175.3867645263672
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                28.24017906188965,
+                77.3906478881836,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 9,
+              "bin": "Clear",
+              "position": [
+                35.00096893310547,
+                42.66499328613281,
+                -166.12600708007812
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 118.4425,
+                "beam": 119.8725,
+                "optical": 121.0625,
+                "drop": 128.0725
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.435,
+                "y": 40.388,
+                "offset": 0.678,
+                "time": 128.205
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 10,
+              "bin": "Steel",
+              "position": [
+                -5.444674968719482,
+                74.06324005126953,
+                -175.366455078125
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 130.8525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.347,
+                "y": 74.882,
+                "offset": 0.363,
+                "time": 131.06083
+              },
+              "massG": 8.419367021437505
+            }
+          ],
+          "result": "steel bin"
+        },
+        "cup": "Steel",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear",
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Steel",
+        "offset": -0.5,
+        "title": "10 / 12 CONFIRMED",
+        "load": {
+          "time": 132.95,
+          "flap": {
+            "angle": 0,
+            "peak": 81.65,
+            "firstOpen": 131.98666666655475,
+            "lastOpen": 132.2999999998878,
+            "maxAnchorError": 0.0047
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.452620029449463,
+                89.29617309570312,
+                -175.38157653808594
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                43.562442779541016,
+                77.36439514160156,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.65064239501953,
+                37.364097595214844,
+                -172.45140075683594
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.188302516937256,
+                82.36385345458984,
+                -175.3992919921875
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.892253875732422,
+                57.77225875854492,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                25.349485397338867,
+                37.3640022277832,
+                -172.4508056640625
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                4.318923473358154,
+                66.91478729248047,
+                -175.4005584716797
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                28.164648056030273,
+                77.5920639038086,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 9,
+              "bin": "Clear",
+              "position": [
+                35.000213623046875,
+                42.66499328613281,
+                -166.12600708007812
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 118.4425,
+                "beam": 119.8725,
+                "optical": 121.0625,
+                "drop": 128.0725
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.435,
+                "y": 40.388,
+                "offset": 0.678,
+                "time": 128.205
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 10,
+              "bin": "Steel",
+              "position": [
+                -5.452495098114014,
+                75.02560424804688,
+                -175.39244079589844
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 130.8525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.347,
+                "y": 74.882,
+                "offset": 0.363,
+                "time": 131.06083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 11,
+              "bin": "Steel",
+              "position": [
+                2.5886731147766113,
+                74.76013946533203,
+                -165.56663513183594
+              ],
+              "contacts": [
+                "marble"
+              ],
+              "stations": {
+                "load": 131.9525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.334,
+                "y": 74.804,
+                "offset": 0.383,
+                "time": 132.16917
+              },
+              "massG": 8.419367021437505
+            }
+          ],
+          "result": "steel bin"
+        },
+        "cup": "Steel",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear",
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Steel"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "expected": "Wood",
+        "offset": 0.75,
+        "title": "11 / 12 CONFIRMED",
+        "load": {
+          "time": 134.05,
+          "flap": {
+            "angle": 0,
+            "peak": 3.846,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0002
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.452541828155518,
+                89.29617309570312,
+                -175.38157653808594
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                43.310672760009766,
+                77.36439514160156,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.65064239501953,
+                37.364097595214844,
+                -172.45140075683594
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.188392639160156,
+                82.36385345458984,
+                -175.3992919921875
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                27.892253875732422,
+                57.41403579711914,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                25.349605560302734,
+                37.3640022277832,
+                -172.4508056640625
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                4.316423416137695,
+                66.91427612304688,
+                -175.4005584716797
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                28.0891170501709,
+                77.7934799194336,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 9,
+              "bin": "Clear",
+              "position": [
+                34.99976348876953,
+                42.66499328613281,
+                -166.12600708007812
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 118.4425,
+                "beam": 119.8725,
+                "optical": 121.0625,
+                "drop": 128.0725
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.435,
+                "y": 40.388,
+                "offset": 0.678,
+                "time": 128.205
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 10,
+              "bin": "Steel",
+              "position": [
+                -5.453028678894043,
+                75.02560424804688,
+                -175.39244079589844
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 130.8525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.347,
+                "y": 74.882,
+                "offset": 0.363,
+                "time": 131.06083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 11,
+              "bin": "Steel",
+              "position": [
+                2.5874404907226562,
+                74.76013946533203,
+                -165.56748962402344
+              ],
+              "contacts": [
+                "marble"
+              ],
+              "stations": {
+                "load": 131.9525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.334,
+                "y": 74.804,
+                "offset": 0.383,
+                "time": 132.16917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 12,
+              "bin": null,
+              "position": [
+                0.13632406294345856,
+                75.46863555908203,
+                -99.21173095703125
+              ],
+              "contacts": [
+                "steel_flap"
+              ],
+              "stations": {
+                "load": 133.0525
+              },
+              "exit": null,
+              "massG": 0.718595656606768
+            }
+          ],
+          "result": "held"
+        },
+        "drop": {
+          "time": 142.99,
+          "flap": {
+            "angle": 0,
+            "peak": 3.846,
+            "firstOpen": null,
+            "lastOpen": null,
+            "maxAnchorError": 0.0004
+          },
+          "positions": [
+            {
+              "id": 1,
+              "bin": "Steel",
+              "position": [
+                -5.452402114868164,
+                89.29617309570312,
+                -175.38157653808594
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble",
+                "rear_cover"
+              ],
+              "stations": {
+                "load": 54.7725
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.392,
+                "y": 75.057,
+                "offset": 0.395,
+                "time": 54.98083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 2,
+              "bin": "Opaque",
+              "position": [
+                42.162235260009766,
+                60.55968475341797,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 55.8725,
+                "beam": 57.30333,
+                "optical": 58.4925,
+                "drop": 65.5025
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.411,
+                "y": 40.409,
+                "offset": 0.709,
+                "time": 65.635
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 3,
+              "bin": "Clear",
+              "position": [
+                44.651180267333984,
+                17.364364624023438,
+                -172.45147705078125
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 68.2825,
+                "beam": 69.7125,
+                "optical": 70.9025,
+                "drop": 77.9125
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.473,
+                "y": 40.344,
+                "offset": 0.622,
+                "time": 78.045
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 4,
+              "bin": "Steel",
+              "position": [
+                5.189573287963867,
+                82.36617279052734,
+                -175.3992919921875
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 80.6925
+              },
+              "exit": {
+                "hole": 0,
+                "x": -0.486,
+                "y": 74.25,
+                "offset": 0.891,
+                "time": 80.95333
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 5,
+              "bin": "Wood",
+              "position": [
+                28.437803268432617,
+                42.626731872558594,
+                -172.4503173828125
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 81.7925,
+                "beam": 83.22333,
+                "optical": 84.41167,
+                "drop": 90.5825
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.546,
+                "y": 40.349,
+                "offset": 0.564,
+                "time": 90.715
+              },
+              "massG": 0.718595656606768
+            },
+            {
+              "id": 6,
+              "bin": "Clear",
+              "position": [
+                25.348712921142578,
+                17.36358070373535,
+                -172.45101928710938
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 93.3625,
+                "beam": 94.79333,
+                "optical": 95.9825,
+                "drop": 102.1525
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.461,
+                "y": 40.355,
+                "offset": 0.638,
+                "time": 102.285
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 7,
+              "bin": "Steel",
+              "position": [
+                4.315024375915527,
+                66.9117202758789,
+                -175.40191650390625
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 104.9325
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.389,
+                "y": 75.1,
+                "offset": 0.401,
+                "time": 105.13917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 8,
+              "bin": "Opaque",
+              "position": [
+                27.63787841796875,
+                60.35673904418945,
+                -172.45033264160156
+              ],
+              "contacts": [
+                "tray"
+              ],
+              "stations": {
+                "load": 106.0325,
+                "beam": 107.46333,
+                "optical": 108.6525,
+                "drop": 115.6625
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.505,
+                "y": 40.399,
+                "offset": 0.627,
+                "time": 115.795
+              },
+              "massG": 1.2012345304471346
+            },
+            {
+              "id": 9,
+              "bin": "Clear",
+              "position": [
+                34.99955749511719,
+                22.66557502746582,
+                -166.13082885742188
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 118.4425,
+                "beam": 119.8725,
+                "optical": 121.0625,
+                "drop": 128.0725
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.435,
+                "y": 40.388,
+                "offset": 0.678,
+                "time": 128.205
+              },
+              "massG": 1.2655863802925167
+            },
+            {
+              "id": 10,
+              "bin": "Steel",
+              "position": [
+                -5.453182220458984,
+                75.02640533447266,
+                -175.39271545410156
+              ],
+              "contacts": [
+                "bin_base_new",
+                "marble"
+              ],
+              "stations": {
+                "load": 130.8525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.347,
+                "y": 74.882,
+                "offset": 0.363,
+                "time": 131.06083
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 11,
+              "bin": "Steel",
+              "position": [
+                2.5904128551483154,
+                74.76011657714844,
+                -165.569580078125
+              ],
+              "contacts": [
+                "marble"
+              ],
+              "stations": {
+                "load": 131.9525
+              },
+              "exit": {
+                "hole": 0,
+                "x": 0.334,
+                "y": 74.804,
+                "offset": 0.383,
+                "time": 132.16917
+              },
+              "massG": 8.419367021437505
+            },
+            {
+              "id": 12,
+              "bin": "Wood",
+              "position": [
+                41.13717269897461,
+                42.1951904296875,
+                -172.45034790039062
+              ],
+              "contacts": [
+                "marble",
+                "tray"
+              ],
+              "stations": {
+                "load": 133.0525,
+                "beam": 134.48333,
+                "optical": 135.67167,
+                "drop": 141.8425
+              },
+              "exit": {
+                "hole": 3,
+                "x": 34.486,
+                "y": 40.377,
+                "offset": 0.629,
+                "time": 141.975
+              },
+              "massG": 0.718595656606768
+            }
+          ],
+          "result": "Wood"
+        },
+        "cup": "Wood",
+        "allBins": [
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Wood",
+          "Clear",
+          "Steel",
+          "Opaque",
+          "Clear",
+          "Steel",
+          "Steel",
+          "Wood"
+        ]
+      }
+    ],
+    "final": {
+      "time": 144.52,
+      "flap": {
+        "angle": 0,
+        "peak": 3.846,
+        "firstOpen": null,
+        "lastOpen": null,
+        "maxAnchorError": 0.0004
+      },
+      "positions": [
+        {
+          "id": 1,
+          "bin": "Steel",
+          "position": [
+            -5.452419281005859,
+            89.29617309570312,
+            -175.38157653808594
+          ],
+          "contacts": [
+            "bin_base_new",
+            "marble",
+            "rear_cover"
+          ],
+          "stations": {
+            "load": 54.7725
+          },
+          "exit": {
+            "hole": 0,
+            "x": 0.392,
+            "y": 75.057,
+            "offset": 0.395,
+            "time": 54.98083
+          },
+          "massG": 8.419367021437505
+        },
+        {
+          "id": 2,
+          "bin": "Opaque",
+          "position": [
+            42.162235260009766,
+            62.56108093261719,
+            -172.45034790039062
+          ],
+          "contacts": [
+            "tray"
+          ],
+          "stations": {
+            "load": 55.8725,
+            "beam": 57.30333,
+            "optical": 58.4925,
+            "drop": 65.5025
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.411,
+            "y": 40.409,
+            "offset": 0.709,
+            "time": 65.635
+          },
+          "massG": 1.2012345304471346
+        },
+        {
+          "id": 3,
+          "bin": "Clear",
+          "position": [
+            44.651180267333984,
+            17.364362716674805,
+            -172.45147705078125
+          ],
+          "contacts": [
+            "marble",
+            "tray"
+          ],
+          "stations": {
+            "load": 68.2825,
+            "beam": 69.7125,
+            "optical": 70.9025,
+            "drop": 77.9125
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.473,
+            "y": 40.344,
+            "offset": 0.622,
+            "time": 78.045
+          },
+          "massG": 1.2655863802925167
+        },
+        {
+          "id": 4,
+          "bin": "Steel",
+          "position": [
+            5.189901828765869,
+            82.36679077148438,
+            -175.3992919921875
+          ],
+          "contacts": [
+            "bin_base_new",
+            "marble"
+          ],
+          "stations": {
+            "load": 80.6925
+          },
+          "exit": {
+            "hole": 0,
+            "x": -0.486,
+            "y": 74.25,
+            "offset": 0.891,
+            "time": 80.95333
+          },
+          "massG": 8.419367021437505
+        },
+        {
+          "id": 5,
+          "bin": "Wood",
+          "position": [
+            29.716890335083008,
+            41.347782135009766,
+            -172.4503173828125
+          ],
+          "contacts": [
+            "tray"
+          ],
+          "stations": {
+            "load": 81.7925,
+            "beam": 83.22333,
+            "optical": 84.41167,
+            "drop": 90.5825
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.546,
+            "y": 40.349,
+            "offset": 0.564,
+            "time": 90.715
+          },
+          "massG": 0.718595656606768
+        },
+        {
+          "id": 6,
+          "bin": "Clear",
+          "position": [
+            25.348848342895508,
+            17.36358070373535,
+            -172.45101928710938
+          ],
+          "contacts": [
+            "marble",
+            "tray"
+          ],
+          "stations": {
+            "load": 93.3625,
+            "beam": 94.79333,
+            "optical": 95.9825,
+            "drop": 102.1525
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.461,
+            "y": 40.355,
+            "offset": 0.638,
+            "time": 102.285
+          },
+          "massG": 1.2655863802925167
+        },
+        {
+          "id": 7,
+          "bin": "Steel",
+          "position": [
+            4.314008712768555,
+            66.9117202758789,
+            -175.40191650390625
+          ],
+          "contacts": [
+            "bin_base_new",
+            "marble"
+          ],
+          "stations": {
+            "load": 104.9325
+          },
+          "exit": {
+            "hole": 0,
+            "x": 0.389,
+            "y": 75.1,
+            "offset": 0.401,
+            "time": 105.13917
+          },
+          "massG": 8.419367021437505
+        },
+        {
+          "id": 8,
+          "bin": "Opaque",
+          "position": [
+            27.570154190063477,
+            62.641326904296875,
+            -172.4503631591797
+          ],
+          "contacts": [
+            "tray"
+          ],
+          "stations": {
+            "load": 106.0325,
+            "beam": 107.46333,
+            "optical": 108.6525,
+            "drop": 115.6625
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.505,
+            "y": 40.399,
+            "offset": 0.627,
+            "time": 115.795
+          },
+          "massG": 1.2012345304471346
+        },
+        {
+          "id": 9,
+          "bin": "Clear",
+          "position": [
+            35.0003662109375,
+            22.665315628051758,
+            -166.13082885742188
+          ],
+          "contacts": [
+            "marble",
+            "tray"
+          ],
+          "stations": {
+            "load": 118.4425,
+            "beam": 119.8725,
+            "optical": 121.0625,
+            "drop": 128.0725
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.435,
+            "y": 40.388,
+            "offset": 0.678,
+            "time": 128.205
+          },
+          "massG": 1.2655863802925167
+        },
+        {
+          "id": 10,
+          "bin": "Steel",
+          "position": [
+            -5.453108310699463,
+            75.02640533447266,
+            -175.39271545410156
+          ],
+          "contacts": [
+            "bin_base_new",
+            "marble"
+          ],
+          "stations": {
+            "load": 130.8525
+          },
+          "exit": {
+            "hole": 0,
+            "x": 0.347,
+            "y": 74.882,
+            "offset": 0.363,
+            "time": 131.06083
+          },
+          "massG": 8.419367021437505
+        },
+        {
+          "id": 11,
+          "bin": "Steel",
+          "position": [
+            2.589522361755371,
+            74.75973510742188,
+            -165.569580078125
+          ],
+          "contacts": [
+            "marble"
+          ],
+          "stations": {
+            "load": 131.9525
+          },
+          "exit": {
+            "hole": 0,
+            "x": 0.334,
+            "y": 74.804,
+            "offset": 0.383,
+            "time": 132.16917
+          },
+          "massG": 8.419367021437505
+        },
+        {
+          "id": 12,
+          "bin": "Wood",
+          "position": [
+            43.663822174072266,
+            42.266212463378906,
+            -172.4503631591797
+          ],
+          "contacts": [
+            "tray"
+          ],
+          "stations": {
+            "load": 133.0525,
+            "beam": 134.48333,
+            "optical": 135.67167,
+            "drop": 141.8425
+          },
+          "exit": {
+            "hole": 3,
+            "x": 34.486,
+            "y": 40.377,
+            "offset": 0.629,
+            "time": 141.975
+          },
+          "massG": 0.718595656606768
+        }
+      ],
+      "result": "Wood"
+    },
+    "step": "adb395a5550db146e28458dd8dc00dcd47efe69a9482f32352d6a043a70d5246",
+    "files": [
+      "FLMAN0.CSV"
+    ],
+    "log": [
+      "CAUGHT 1 Steel",
+      "CAUGHT 2 Opaque",
+      "CAUGHT 3 Clear",
+      "CAUGHT 4 Steel",
+      "CAUGHT 5 Wood",
+      "CAUGHT 6 Clear",
+      "CAUGHT 7 Steel",
+      "CAUGHT 8 Opaque",
+      "CAUGHT 9 Clear",
+      "CAUGHT 10 Steel",
+      "CAUGHT 11 Steel",
+      "CAUGHT 12 Wood"
+    ]
+  }
+}

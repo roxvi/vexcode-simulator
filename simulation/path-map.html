@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marble routes through the sorter</title>
+<style>
+:root {
+  color: var(--foreground, #20332f);
+  font-family: var(--font-sans, system-ui, sans-serif);
+  --line:var(--border,#ccd6d3);
+  --soft:var(--muted-foreground,#51665e);
+  --pass:color-mix(in srgb,var(--success,#11614f) 70%,var(--foreground,#20332f));
+  --stop:color-mix(in srgb,var(--destructive,#b64329) 70%,var(--foreground,#20332f));
+  --note:var(--info,#236c9e);
+  --shade:var(--secondary,#ebf1ed);
+}
+* { box-sizing:border-box }
+body { margin:0 }
+main { max-width:900px; margin:auto; font-size:14px; line-height:1.45 }
+section { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:24px }
+h2 { font-size:15px; line-height:1.35; margin:0 0 6px; font-weight:640 }
+p { margin:5px 0 0; color:var(--soft); text-wrap:pretty; font-size:13px }
+figure { margin:0 }
+svg { display:block; width:100%; height:185px; font-size:12px; font-family:inherit; overflow:visible }
+svg text { fill:currentColor }
+svg .muted { fill:var(--soft) }
+.box { fill:var(--shade); stroke:var(--line); stroke-width:1 }
+.impact { fill:var(--stop); font-weight:650 }
+.dim { fill:none; stroke:var(--stop); stroke-width:1.6 }
+.score { display:flex; align-items:baseline; justify-content:space-between; gap:10px; border-bottom:1px solid var(--line); margin-bottom:6px }
+.score b { font-size:17px; font-variant-numeric:tabular-nums; font-weight:680 }
+.bad { color:var(--stop) }
+.good { color:var(--pass) }
+.routes { min-height:185px; display:flex; flex-direction:column; justify-content:center; gap:14px }
+.bar { display:grid; grid-template-columns:repeat(12,1fr); gap:4px; margin-top:6px }
+.bar i { height:13px; border-radius:2px; background:var(--line) }
+.steel i:nth-child(-n+3) { background:var(--note) }
+.other i:nth-child(-n+9) { background:var(--pass) }
+.title { display:flex; align-items:baseline; gap:8px }
+.title strong { font-size:19px; font-weight:650; line-height:1 }
+.title small { color:var(--soft); font-size:12px }
+.caption { display:flex; align-items:center; gap:8px; margin:12px 0 0; border-top:1px solid var(--line); padding-top:10px; line-height:1.45 }
+@media (max-width:570px) {
+  section { grid-template-columns:1fr; gap:18px }
+  .routes { min-height:0; gap:14px; padding:10px 0 5px }
+  svg { height:170px }
+}
+</style>
+</head>
+<body>
+<main>
+<section>
+  <figure>
+    <div class="score"><h2>Hopper to flap</h2><b class="bad">0 / 12</b></div>
+    <svg viewBox="0 0 310 185" role="img" aria-label="Assembly 69 center section. A 12.7 mm marble jams between the hopper lip and inclined ramp.">
+      <path class="box" d="M162 0H182V44H162ZM56.3 124.5L296 166.8V185H262L56.3 148.5Z"/>
+      <path d="M56.3 124.5L296 166.8" stroke="var(--soft)" stroke-width="1.6"/>
+      <text class="muted" x="194" y="23">Hopper lip</text>
+      <text class="muted" x="68" y="142" transform="rotate(10 68 142)">Ramp mount</text>
+      <circle cx="136.2" cy="87.66" r="50.8" fill="var(--info-surface,var(--shade))" stroke="var(--note)" stroke-width="1.8"/>
+      <text x="136.2" y="85" text-anchor="middle" font-size="14" font-weight="640">12.7 mm</text>
+      <text x="136.2" y="102" text-anchor="middle" class="muted">marble</text>
+      <path class="dim" d="M162 44H207M162 143.18H207M202 44V143.18"/>
+      <text class="impact" x="211" y="95" font-size="12">12.40 mm gap</text>
+      <circle r="3.3" cx="162" cy="44" fill="var(--stop)"/>
+      <path class="dim" d="M162 44L126 19H106"/>
+      <text x="53" y="22" class="impact">Blocked</text>
+    </svg>
+    <figcaption><p>Assembly 69. The gap perpendicular to the slope is 12.21 mm. A 12.7 mm marble catches at the lip.</p></figcaption>
+  </figure>
+  <figure>
+    <div class="score"><h2>Proposed tray</h2><b class="good">12 / 12</b></div>
+    <div class="routes">
+      <div>
+        <div class="title"><strong>3</strong> steel <small>Rear opening</small></div>
+        <div class="bar steel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>Steel opened the passive flap. The operator confirmed each catch.</p>
+      </div>
+      <div>
+        <div class="title"><strong>9</strong> lighter marbles <small>Sliding tray</small></div>
+        <div class="bar other" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>Three clear, three wood and three opaque marbles landed in separate compartments.</p>
+      </div>
+    </div>
+    <figcaption><p>The tray moved to +20, 0 or −20 mm before release. All twelve stayed in their measured bins.</p></figcaption>
+  </figure>
+</section>
+<p class="caption">Simulation only. Hand loading assumes the upper feed parts are removed and the flap starts opening under a 4.5 g load at its center.</p>
+</main>
+</body>
+</html>

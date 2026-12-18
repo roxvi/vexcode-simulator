@@ -1,0 +1,52 @@
+{
+  "sha256": "adb395a5550db146e28458dd8dc00dcd47efe69a9482f32352d6a043a70d5246",
+  "tests": [
+    {
+      "omit": [],
+      "position": [
+        -0.0002290796401211992,
+        33.50694274902344,
+        -1.184482216835022
+      ],
+      "contacts": [
+        "ramp_mount",
+        "hopper_frame"
+      ],
+      "stations": {},
+      "exit": null
+    },
+    {
+      "omit": [
+        "hopper_frame"
+      ],
+      "position": [
+        0.00003458077844697982,
+        38.9034538269043,
+        -2.1258316040039062
+      ],
+      "contacts": [
+        "ramp_mount",
+        "ramp"
+      ],
+      "stations": {},
+      "exit": null
+    },
+    {
+      "omit": [
+        "hopper_frame",
+        "ramp"
+      ],
+      "position": [
+        0.000028464628485380672,
+        77.2459945678711,
+        -10.613468170166016
+      ],
+      "contacts": [
+        "ramp_mount",
+        "load_guide"
+      ],
+      "stations": {},
+      "exit": null
+    }
+  ]
+}
